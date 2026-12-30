@@ -12,7 +12,7 @@ by **Vyrja Studio**. It is licensed under **GPL-2.0-or-later**, same as upstream
 | Theme | Brand theme (navy `#26236B`, orange `#FF6B4A`, cream `#FAF9FD`) as one stylesheet: `core/resources/vyrja-theme.qss` + `core/src/VyrjaTheme.cpp`. Light and dark variants. |
 | Quick actions | **Ctrl+K** command palette in the Master: type "kunci", "lock", "message"… and run any action. Shows whether it applies to selected or all computers. (`master/src/CommandPalette.*`) |
 | Live status | Header bar shows online / offline / problem counters (dot, ring, square, so state never depends on color alone), the status bar shows the selection count. Updated every second. |
-| Indonesian | `translations/veyon_id.ts` completed for all Master/Configurator/feature UI (LDAP, WebAPI, Windows-service and CLI texts still English). |
+| Indonesian + Simplified Chinese | `translations/veyon_id.ts` and `translations/veyon_zh_CN.ts` completed for all Master/Configurator/feature UI incl. Vyrja-only strings (LDAP, WebAPI, Windows-service and CLI texts still English in id). 36 further upstream languages ship as-is. |
 | **Quick Setup wizard** | New "Quick Setup" button in Vyrja Setup (opens automatically on first run). *Teacher*: creates the class key, saves a key file for students, scans the network for student PCs (port 11100) and adds them to a room. *Student*: pick the teacher's key file, enable service. No manual key/auth/directory configuration needed. (`configurator/src/SetupWizard.*`) |
 | **Quick class** | Toolbar menu + Ctrl+K entries: focus (lock all), unlock, announcement, break with auto-unlock timer, work timer with 5-minute warning, attendance CSV export (Documents/Vyrja Attendance), select online/offline/problem computers, invert/clear selection. (`master/src/ClassScenes.*`) |
 | Layout | Toolbar grouped into Monitor / Teach / Files / Power & sessions with separators; empty-state hint when no computers are shown; Master offers to open Quick Setup if no key exists. |
@@ -42,9 +42,13 @@ Without submodules, a reduced build (Master, Configurator, core plugins) works w
     cmake -G Ninja -B build -DWITH_WEBAPI=OFF -DWITH_TESTS=OFF -DSKIP_PLUGINS="ldap;vncserver" \
           -DCMAKE_CXX_FLAGS="-Wno-error=maybe-uninitialized"
 
-Windows installer: use Veyon's normal mingw cross-build (`ci/` / `nsis/`); not tested here.
+Windows installer: built by `.github/workflows/vyrja-build.yml` (MSYS2 UCRT64, translations ON).
 
 ## Language
 
-Configurator -> General -> Language, or `veyon-cli config set UI/Language "Bahasa Indonesia (id_ID)"`.
+Configurator -> General -> Language (e.g. `Chinese - 简体中文 (zh_CN)` or
+`Indonesian - Bahasa Indonesia (id_ID)`), then restart the app. Or via CLI:
+`veyon-cli config set UI/Language "Chinese - 简体中文 (zh_CN)"`.
+All 38 `translations/veyon_*.ts` files are compiled to `.qm` and installed
+(Windows installer included) when `WITH_TRANSLATIONS=ON` (the default).
 Color scheme: General -> Color scheme (System / Light / Dark).

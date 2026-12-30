@@ -1,19 +1,19 @@
 project:
-  name: Veyon
+  name: Vyrja Classroom
   version: 4.11.4
   copyright: 2004-2026
   author: Tobias Junghans
   contact: Tobias Junghans <tobydox@veyon.io>
   contributors:
     - Tobias Junghans <tobydox@veyon.io>
-  description: Virtual Eye On Networks - OpenSource classroom management
+  description: Open-source classroom management by Vyrja Studio (fork of Veyon 4.11.4)
   license: GPL-2.0
   category: Education
-  homepage: https://veyon.io
+  homepage: https://github.com/MHFADev/vyrja-class
   repository:
     type: git
-    url: https://github.com/veyon/veyon.git
+    url: https://github.com/MHFADev/vyrja-class.git
   bugs:
-    url: https://github.com/veyon/veyon/issues
+    url: https://github.com/MHFADev/vyrja-class/issues
   documentation:
-    url: https://docs.veyon.io
+    url: https://github.com/MHFADev/vyrja-class/blob/main/README.md

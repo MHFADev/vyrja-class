@@ -56,7 +56,7 @@ fokus — tanpa harus berkeliling ruangan.
   absensi ke CSV.
 * **Status live** — penghitung komputer online / offline / bermasalah di header
   dan jumlah komputer terpilih di status bar, diperbarui setiap detik.
-* **Bahasa Indonesia** — antarmuka Master dan Setup diterjemahkan penuh.
+* **Bahasa Indonesia & 简体中文 (zh_CN)** — antarmuka Master dan Setup diterjemahkan penuh, plus 36 bahasa lain dari upstream (lihat [Bahasa](#bahasa)).
 * **Tema Vyrja** — identitas visual navy `#26236B`, oranye `#FF6B4A`, dan krem
   `#FAF9FD`, dengan varian terang dan gelap.
 
@@ -69,6 +69,20 @@ Installer siap pakai tersedia di halaman
 * **Linux** — paket `.deb` untuk Ubuntu 24.04 dan Debian 12
 
 Mau build sendiri dari source? Lihat [BUILDING.md](BUILDING.md).
+Edisi RMM opsional (kontrol plane lokal PocketBase): lihat [RMM.md](RMM.md).
+
+## Bahasa
+
+Antarmuka tersedia dalam 38 bahasa. Yang diterjemahkan penuh untuk fitur khas
+Vyrja: **Bahasa Indonesia (id)** dan **简体中文 / Simplified Chinese (zh_CN)**.
+Bahasa lain dari upstream (Inggris, Deutsch, Français, Italiano, Svenska,
+Українська, 繁體中文 zh_TW, 日本語, 한국어, Español, Português, Русский, العربية,
+dan lainnya) ikut terpasang; sebagian string khas Vyrja di bahasa tersebut
+mungkin masih tampil dalam bahasa Inggris.
+
+Cara mengganti bahasa: buka **Vyrja Setup → General → Language**, pilih bahasa
+(mis. `Chinese - 简体中文 (zh_CN)`), lalu restart aplikasi. Lewat CLI:
+`veyon-cli config set UI/Language "Chinese - 简体中文 (zh_CN)"`.
 
 ## Berdasarkan Veyon
 
