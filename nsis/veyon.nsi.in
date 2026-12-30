@@ -1,6 +1,6 @@
 !define APP_NAME "Vyrja Classroom"
 !define COMP_NAME "Vyrja Studio"
-!define WEB_SITE "https://veyon.io"
+!define WEB_SITE "https://github.com/MHFADev/vyrja-class"
 !define VERSION "@VERSION_MAJOR@.@VERSION_MINOR@.@VERSION_PATCH@.@VERSION_BUILD@"
 !define COPYRIGHT "2004-2026 Veyon Solutions / Tobias Junghans"
 !define DESCRIPTION "Vyrja Classroom Installer (based on Veyon)"
@@ -270,8 +270,8 @@ ${If} ${Errors}
 CreateDirectory "$SMPROGRAMS\Vyrja Classroom"
 CreateShortCut "$SMPROGRAMS\Vyrja Classroom\Vyrja Setup.lnk" "$INSTDIR\vyrja-configurator.exe"
 CreateShortCut "$SMPROGRAMS\Vyrja Classroom\Uninstall Vyrja Classroom.lnk" "$INSTDIR\uninstall.exe"
-WriteIniStr "$INSTDIR\Veyon website.url" "InternetShortcut" "URL" "${WEB_SITE}"
-CreateShortCut "$SMPROGRAMS\Vyrja Classroom\Veyon Website (upstream).lnk" "$INSTDIR\Veyon website.url"
+WriteIniStr "$INSTDIR\Vyrja Classroom website.url" "InternetShortcut" "URL" "${WEB_SITE}"
+CreateShortCut "$SMPROGRAMS\Vyrja Classroom\Vyrja Classroom Website.lnk" "$INSTDIR\Vyrja Classroom website.url"
 ${EndIf}
 
 WriteRegStr ${REG_ROOT} "${REG_APP_PATH}" "" "$INSTDIR\${MAIN_APP_EXE}"
@@ -319,6 +319,7 @@ RmDir "$INSTDIR"
 Delete "$SMPROGRAMS\Vyrja Classroom\Vyrja Classroom.lnk"
 Delete "$SMPROGRAMS\Vyrja Classroom\Vyrja Setup.lnk"
 Delete "$SMPROGRAMS\Vyrja Classroom\Uninstall Vyrja Classroom.lnk"
+Delete "$SMPROGRAMS\Vyrja Classroom\Vyrja Classroom Website.lnk"
 Delete "$SMPROGRAMS\Vyrja Classroom\Veyon Website (upstream).lnk"
 RmDir "$SMPROGRAMS\Vyrja Classroom"
 
