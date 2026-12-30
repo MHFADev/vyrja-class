@@ -85,8 +85,15 @@ jobs:
         with:
           submodules: recursive
       - name: Mark workspace as safe for Git
+        shell: bash
         run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+      - name: Install Linux build dependencies missing from CI container
+        shell: bash
+        run: |
+          apt-get update
+          DEBIAN_FRONTEND=noninteractive apt-get install --no-install-recommends -y libvncserver-dev libxkbcommon-dev libxkbcommon-x11-dev xorg-dev libfakekey-dev
       - name: Build Debian package
+        shell: bash
         env:
           CMAKE_FLAGS: '-DSKIP_PLUGINS=ldap;webapi -DCMAKE_CXX_FLAGS=-Wno-deprecated-enum-enum-conversion'
         run: |
