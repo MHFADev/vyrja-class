@@ -19,6 +19,7 @@ jobs:
     name: Windows installer (.exe)
     runs-on: windows-latest
     strategy:
+      fail-fast: false
       matrix:
         arch: [x86_64]
     steps:
@@ -54,7 +55,9 @@ jobs:
         shell: msys2 {0}
         env:
           CMAKE_FLAGS: '-DSKIP_PLUGINS=ldap;webapi -DWITH_TRANSLATIONS=ON -DCMAKE_CXX_FLAGS=-Wno-unused-but-set-variable'
-        run: .ci/windows/build.sh "${{ matrix.arch }}" create-windows-installer
+        run: |
+          set -o pipefail
+          .ci/windows/build.sh "${{ matrix.arch }}" create-windows-installer 2>&1 | tee /tmp/build.log || { tail -n 60 /tmp/build.log | while IFS= read -r l; do echo "::error::$l"; done; exit 1; }
       - name: Collect Windows installer
         shell: msys2 {0}
         run: |
@@ -72,6 +75,7 @@ jobs:
     name: Linux package (.deb)
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         dist: [ubuntu.24.04, debian.12]
     container: veyon/ci.linux.${{ matrix.dist }}
@@ -85,7 +89,9 @@ jobs:
       - name: Build Debian package
         env:
           CMAKE_FLAGS: '-DSKIP_PLUGINS=ldap;webapi -DCMAKE_CXX_FLAGS=-Wno-deprecated-enum-enum-conversion'
-        run: .ci/linux.${{ matrix.dist }}/script.sh "$GITHUB_WORKSPACE" /tmp skip-source-tarball
+        run: |
+          set -o pipefail
+          .ci/linux.${{ matrix.dist }}/script.sh "$GITHUB_WORKSPACE" /tmp skip-source-tarball 2>&1 | tee /tmp/build.log || { tail -n 60 /tmp/build.log | while IFS= read -r l; do echo "::error::$l"; done; exit 1; }
       - name: Collect Debian package
         shell: bash
         run: |
