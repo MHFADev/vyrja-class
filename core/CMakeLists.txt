@@ -62,7 +62,7 @@ if(VEYON_BUILD_WINDOWS)
 	set_target_properties(veyon-core PROPERTIES OUTPUT_NAME "vyrja-core")
 	add_windows_resources(veyon-core
 		NAME VeyonCore
-		DESCRIPTION "Veyon Core Library")
+		DESCRIPTION "Vyrja Classroom Core Library")
 	if(NOT WITH_CORE_ONLY)
 		install(TARGETS veyon-core RUNTIME DESTINATION ${VEYON_LIB_DIR})
 	endif()
