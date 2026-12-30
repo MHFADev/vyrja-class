@@ -2547,7 +2547,7 @@ Make sure that the names of the keys belonging to each other are identical on al
     </message>
     <message>
         <source>Query user groups from user attribute</source>
-        <translation type="unfinished"/>
+        <translation>从用户属性查询用户组</translation>
     </message>
     <message>
         <source>Query nested user groups (supported by AD only)</source>
@@ -2595,7 +2595,7 @@ Make sure that the names of the keys belonging to each other are identical on al
     </message>
     <message>
         <source>List all user groups</source>
-        <translation type="unfinished"/>
+        <translation>列出所有用户组</translation>
     </message>
     <message>
         <source>List all groups of a user</source>
@@ -2607,7 +2607,7 @@ Make sure that the names of the keys belonging to each other are identical on al
     </message>
     <message>
         <source>List all computers at a specific location</source>
-        <translation type="unfinished"/>
+        <translation>列出特定位置的所有计算机</translation>
     </message>
     <message>
         <source>Computers</source>
@@ -3526,31 +3526,31 @@ Press and hold to load arrangement from a file or save current arrangement to a 
     </message>
     <message>
         <source>Monitoring view</source>
-        <translation type="unfinished"/>
+        <translation>监控视图</translation>
     </message>
     <message>
         <source>Visibility mode</source>
-        <translation type="unfinished"/>
+        <translation>可见性模式</translation>
     </message>
     <message>
         <source>Aspect ratio</source>
-        <translation type="unfinished"/>
+        <translation>宽高比</translation>
     </message>
     <message>
         <source>Normal</source>
-        <translation type="unfinished"/>
+        <translation>正常</translation>
     </message>
     <message>
         <source>Blurred</source>
-        <translation type="unfinished"/>
+        <translation>模糊</translation>
     </message>
     <message>
         <source>Hidden</source>
-        <translation type="unfinished"/>
+        <translation>隐藏</translation>
     </message>
     <message>
         <source>Grid spacing</source>
-        <translation type="unfinished"/>
+        <translation>网格间距</translation>
     </message>
     <message>
         <source>Image quality</source>
@@ -3558,23 +3558,23 @@ Press and hold to load arrangement from a file or save current arrangement to a 
     </message>
     <message>
         <source>Display label</source>
-        <translation type="unfinished"/>
+        <translation>显示标签</translation>
     </message>
     <message>
         <source>Refresh rate</source>
-        <translation type="unfinished"/>
+        <translation>刷新率</translation>
     </message>
     <message>
         <source>Grid sizing mode</source>
-        <translation type="unfinished"/>
+        <translation>网格尺寸模式</translation>
     </message>
     <message>
         <source>Full-length labels (scales down all thumbnails)</source>
-        <translation type="unfinished"/>
+        <translation>完整标签（缩小所有缩略图）</translation>
     </message>
     <message>
         <source>Maximized thumbnails (truncated labels)</source>
-        <translation type="unfinished"/>
+        <translation>最大化缩略图（截断标签）</translation>
     </message>
     <message>
         <source>Remote access</source>
@@ -3737,15 +3737,15 @@ Press and hold to load arrangement from a file or save current arrangement to a 
     <name>PipeWireVncConfigurationWidget</name>
     <message>
         <source>PipeWire VNC server configuration</source>
-        <translation type="unfinished"/>
+        <translation>PipeWire VNC 服务器配置</translation>
     </message>
     <message>
         <source>Remember the screen sharing approval across restarts</source>
-        <translation type="unfinished"/>
+        <translation>重启后记住屏幕共享批准</translation>
     </message>
     <message>
         <source>The approval token is stored in the user&apos;s state directory. Any program running as the same user can read it and share the screen without asking.</source>
-        <translation type="unfinished"/>
+        <translation>批准令牌存储在用户的状态目录中。以同一用户身份运行的任何程序都可以读取它并在不询问的情况下共享屏幕。</translation>
     </message>
 </context>
 <context>
@@ -5035,6 +5035,703 @@ Example: [^-]*-(PC[0-9]*)</source>
     <message>
         <source>Do not use X Damage extension</source>
         <translation>不要使用 X Damage 扩展</translation>
+    </message>
+</context>
+<context>
+    <name>AboutDialog</name>
+    <message>
+        <source>About Vyrja Classroom</source>
+        <translation>关于 Vyrja Classroom</translation>
+    </message>
+    <message>
+        <source>Based on:</source>
+        <translation>基于：</translation>
+    </message>
+    <message>
+        <source>Support the original Veyon project</source>
+        <translation>支持原版 Veyon 项目</translation>
+    </message>
+    <message>
+        <source>Current language not translated yet (or native English).
+
+If you're interested in translating Vyrja Classroom (based on Veyon) into your local or another language or want to improve an existing translation, please contact the developers!</source>
+        <translation>当前语言尚未翻译（或为原生英语）。\n\n如果您有兴趣将 Vyrja Classroom（基于 Veyon）翻译成您的本地语言或其他语言，或想改进现有翻译，请联系开发者！</translation>
+    </message>
+    <message>
+        <source>About Vyrja Classroom %1</source>
+        <translation>关于 Vyrja Classroom %1</translation>
+    </message>
+</context>
+<context>
+    <name>AccessControlPage</name>
+    <message>
+        <source>Please add the groups whose members should be authorized to access computers in your Vyrja network.</source>
+        <translation>请添加其成员有权访问您的 Vyrja 网络中计算机的组。</translation>
+    </message>
+</context>
+<context>
+    <name>ClassScenes</name>
+    <message>
+        <source>Online</source>
+        <translation>在线</translation>
+    </message>
+    <message>
+        <source>Offline</source>
+        <translation>离线</translation>
+    </message>
+    <message>
+        <source>Connecting</source>
+        <translation>连接中</translation>
+    </message>
+    <message>
+        <source>Problem</source>
+        <translation>有问题</translation>
+    </message>
+    <message>
+        <source>Quick class</source>
+        <translation>快速课堂</translation>
+    </message>
+    <message>
+        <source>Selection</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <source>Focus: lock all screens</source>
+        <translation>专注：锁定所有屏幕</translation>
+    </message>
+    <message>
+        <source>Locks screens and input devices so everybody looks at you.</source>
+        <translation>锁定屏幕和输入设备，让所有人看着您。</translation>
+    </message>
+    <message>
+        <source>Continue learning: unlock screens</source>
+        <translation>继续学习：解锁屏幕</translation>
+    </message>
+    <message>
+        <source>Unlocks the screens and returns to monitoring.</source>
+        <translation>解锁屏幕并返回监控模式。</translation>
+    </message>
+    <message>
+        <source>Send announcement…</source>
+        <translation>发送公告…</translation>
+    </message>
+    <message>
+        <source>Type a message that pops up on the selected (or all) computers.</source>
+        <translation>输入一条会弹出在所选（或所有）计算机上的消息。</translation>
+    </message>
+    <message>
+        <source>Start break (auto unlock)…</source>
+        <translation>开始休息（自动解锁）…</translation>
+    </message>
+    <message>
+        <source>Locks screens with a message and unlocks them automatically when the break is over.</source>
+        <translation>锁定屏幕并显示消息，休息结束时自动解锁。</translation>
+    </message>
+    <message>
+        <source>Work timer with reminders…</source>
+        <translation>带提醒的任务计时器…</translation>
+    </message>
+    <message>
+        <source>Counts down e.g. an exercise and warns the students 5 minutes before the end.</source>
+        <translation>例如为练习倒计时，并在结束前 5 分钟提醒学生。</translation>
+    </message>
+    <message>
+        <source>Cancel running timer</source>
+        <translation>取消正在运行的计时器</translation>
+    </message>
+    <message>
+        <source>Stops the break or work timer.</source>
+        <translation>停止休息或任务计时器。</translation>
+    </message>
+    <message>
+        <source>Save attendance list</source>
+        <translation>保存出勤名单</translation>
+    </message>
+    <message>
+        <source>Saves who is logged in on which computer right now to a CSV file (opens in Excel).</source>
+        <translation>将当前谁在哪台计算机上登录保存到 CSV 文件（可在 Excel 中打开）。</translation>
+    </message>
+    <message>
+        <source>Select all online computers</source>
+        <translation>选择所有在线计算机</translation>
+    </message>
+    <message>
+        <source>Selects every computer that can be controlled.</source>
+        <translation>选择每台可控制的计算机。</translation>
+    </message>
+    <message>
+        <source>Select all offline computers</source>
+        <translation>选择所有离线计算机</translation>
+    </message>
+    <message>
+        <source>Handy for Wake-on-LAN ("Power on").</source>
+        <translation>便于 Wake-on-LAN（“开机”）。</translation>
+    </message>
+    <message>
+        <source>Select computers with problems</source>
+        <translation>选择有问题的计算机</translation>
+    </message>
+    <message>
+        <source>Selects computers where the service is missing or authentication failed.</source>
+        <translation>选择服务缺失或身份验证失败的计算机。</translation>
+    </message>
+    <message>
+        <source>Invert selection</source>
+        <translation>反选</translation>
+    </message>
+    <message>
+        <source>Selects what is not selected and vice versa.</source>
+        <translation>选择未选中的，反之亦然。</translation>
+    </message>
+    <message>
+        <source>Clear selection</source>
+        <translation>清除选择</translation>
+    </message>
+    <message>
+        <source>Deselects all computers (actions then apply to all visible computers).</source>
+        <translation>取消选择所有计算机（操作随后适用于所有可见计算机）。</translation>
+    </message>
+    <message>
+        <source>Send announcement</source>
+        <translation>发送公告</translation>
+    </message>
+    <message>
+        <source>Message for the students:</source>
+        <translation>给学生的消息：</translation>
+    </message>
+    <message>
+        <source>Announcement</source>
+        <translation>公告</translation>
+    </message>
+    <message>
+        <source>Start break</source>
+        <translation>开始休息</translation>
+    </message>
+    <message>
+        <source>Break length in minutes:</source>
+        <translation>休息时长（分钟）：</translation>
+    </message>
+    <message>
+        <source>Break time! Please be back in %1 minutes.</source>
+        <translation>休息时间！请在 %1 分钟内回来。</translation>
+    </message>
+    <message>
+        <source>Break</source>
+        <translation>休息</translation>
+    </message>
+    <message>
+        <source>The break is over. Let's continue!</source>
+        <translation>休息结束。我们继续吧！</translation>
+    </message>
+    <message>
+        <source>Work timer</source>
+        <translation>任务计时器</translation>
+    </message>
+    <message>
+        <source>Time for the task in minutes:</source>
+        <translation>任务时间（分钟）：</translation>
+    </message>
+    <message>
+        <source>You have %1 minutes for this task.</source>
+        <translation>您有 %1 分钟完成此任务。</translation>
+    </message>
+    <message>
+        <source>Task</source>
+        <translation>任务</translation>
+    </message>
+    <message>
+        <source>5 minutes left!</source>
+        <translation>还剩 5 分钟！</translation>
+    </message>
+    <message>
+        <source>Time is up. Please stop working and look to the front.</source>
+        <translation>时间到。请停止工作，看向前方。</translation>
+    </message>
+    <message>
+        <source>Attendance</source>
+        <translation>出勤</translation>
+    </message>
+    <message>
+        <source>Could not write %1</source>
+        <translation>无法写入 %1</translation>
+    </message>
+    <message>
+        <source>Attendance saved</source>
+        <translation>出勤已保存</translation>
+    </message>
+    <message>
+        <source>%1 of %2 computers have a logged-in user.
+
+Saved to:
+%3</source>
+        <translation>%2 台计算机中有 %1 台有用户登录。\n\n已保存到：\n%3</translation>
+    </message>
+    <message>
+        <source>Open folder</source>
+        <translation>打开文件夹</translation>
+    </message>
+</context>
+<context>
+    <name>CommandPalette</name>
+    <message>
+        <source>Type what you want to do, e.g. "lock", "message" or "screenshot" …</source>
+        <translation>输入您想做的事，例如“锁定”、“消息”或“截图”…</translation>
+    </message>
+    <message>
+        <source>Applies to the %1 selected computer(s)</source>
+        <translation>适用于所选的 %1 台计算机</translation>
+    </message>
+    <message>
+        <source>No computer selected – applies to all visible computers</source>
+        <translation>未选择计算机 – 适用于所有可见计算机</translation>
+    </message>
+</context>
+<context>
+    <name>ComputerControlListModel</name>
+    <message>
+        <source>Vyrja Service unreachable or not running</source>
+        <translation>Vyrja 服务无法访问或未运行</translation>
+    </message>
+</context>
+<context>
+    <name>ComputerControlServer</name>
+    <message>
+        <source>Vyrja Service %1 at %2:%3</source>
+        <translation>Vyrja 服务 %1 位于 %2:%3</translation>
+    </message>
+</context>
+<context>
+    <name>DemoClient</name>
+    <message>
+        <source>Vyrja Demo</source>
+        <translation>Vyrja 演示</translation>
+    </message>
+</context>
+<context>
+    <name>GeneralConfigurationPage</name>
+    <message>
+        <source>Vyrja Service</source>
+        <translation>Vyrja 服务</translation>
+    </message>
+    <message>
+        <source>The Vyrja service needs to be stopped temporarily in order to remove the log files. Continue?</source>
+        <translation>需要暂时停止 Vyrja 服务才能删除日志文件。继续吗？</translation>
+    </message>
+</context>
+<context>
+    <name>MainWindow</name>
+    <message>
+        <source>Vyrja Setup</source>
+        <translation>Vyrja 设置</translation>
+    </message>
+    <message>
+        <source>About Vyrja Classroom</source>
+        <translation>关于 Vyrja Classroom</translation>
+    </message>
+    <message>
+        <source>Vyrja Setup %1</source>
+        <translation>Vyrja 设置 %1</translation>
+    </message>
+    <message>
+        <source>Search and run any action, e.g. lock screens or send a message</source>
+        <translation>搜索并运行任何操作，例如锁定屏幕或发送消息</translation>
+    </message>
+    <message>
+        <source>The feature "%1" is still active. Please stop it before closing Vyrja Classroom.</source>
+        <translation>功能“%1”仍在运行。请在关闭 Vyrja Classroom 前停止它。</translation>
+    </message>
+    <message>
+        <source>%1 online</source>
+        <translation>%1 台在线</translation>
+    </message>
+    <message>
+        <source>%1 offline</source>
+        <translation>%1 台离线</translation>
+    </message>
+    <message>
+        <source>%1 with problems</source>
+        <translation>%1 台有问题</translation>
+    </message>
+    <message>
+        <source>%1 selected</source>
+        <translation>已选择 %1 台</translation>
+    </message>
+    <message>
+        <source>Quick Setup</source>
+        <translation>快速设置</translation>
+    </message>
+    <message>
+        <source>Guided setup for teacher and student computers</source>
+        <translation>教师和学生计算机的引导设置</translation>
+    </message>
+    <message>
+        <source>Quick class</source>
+        <translation>快速课堂</translation>
+    </message>
+    <message>
+        <source>One-click actions: focus, break timer, announcement, attendance, quick selection</source>
+        <translation>一键操作：专注、休息计时器、公告、出勤、快速选择</translation>
+    </message>
+    <message>
+        <source>No computers yet</source>
+        <translation>尚无计算机</translation>
+    </message>
+    <message>
+        <source>Pick a room under &lt;b&gt;Locations &amp;amp; computers&lt;/b&gt;, or run &lt;b&gt;Quick Setup&lt;/b&gt; in Vyrja Setup to find student computers automatically.</source>
+        <translation>在&lt;b&gt;位置和计算机&lt;/b&gt;下选择一个教室，或在 Vyrja 设置中运行&lt;b&gt;快速设置&lt;/b&gt;自动查找学生计算机。</translation>
+    </message>
+    <message>
+        <source>Choose a room</source>
+        <translation>选择教室</translation>
+    </message>
+    <message>
+        <source>Search actions (Ctrl+K)</source>
+        <translation>搜索操作 (Ctrl+K)</translation>
+    </message>
+    <message>
+        <source>Setup needed</source>
+        <translation>需要设置</translation>
+    </message>
+    <message>
+        <source>This computer is not set up yet (no valid authentication key was found).
+
+Open Quick Setup - it takes about a minute and guides you step by step.</source>
+        <translation>此计算机尚未设置（未找到有效的身份验证密钥）。\n\n打开快速设置 – 只需约一分钟，并逐步引导您。</translation>
+    </message>
+    <message>
+        <source>Open Quick Setup</source>
+        <translation>打开快速设置</translation>
+    </message>
+    <message>
+        <source>Later</source>
+        <translation>稍后</translation>
+    </message>
+    <message>
+        <source>Classroom control center</source>
+        <translation>课堂控制中心</translation>
+    </message>
+    <message>
+        <source>Quick actions   Ctrl+K</source>
+        <translation>快速操作   Ctrl+K</translation>
+    </message>
+    <message>
+        <source>Monitor</source>
+        <translation>监控</translation>
+    </message>
+    <message>
+        <source>Teach</source>
+        <translation>教学</translation>
+    </message>
+    <message>
+        <source>Files</source>
+        <translation>文件</translation>
+    </message>
+    <message>
+        <source>Power &amp; sessions</source>
+        <translation>电源和会话</translation>
+    </message>
+    <message>
+        <source>More</source>
+        <translation>更多</translation>
+    </message>
+    <message>
+        <source>Class</source>
+        <translation>课堂</translation>
+    </message>
+    <message>
+        <source>Mode: %1</source>
+        <translation>模式：%1</translation>
+    </message>
+    <message>
+        <source>Monitoring</source>
+        <translation>监控中</translation>
+    </message>
+    <message>
+        <source>Settings and security keys</source>
+        <translation>设置和安全密钥</translation>
+    </message>
+</context>
+<context>
+    <name>PasswordDialog</name>
+    <message>
+        <source>Vyrja Logon</source>
+        <translation>Vyrja 登录</translation>
+    </message>
+</context>
+<context>
+    <name>RemoteAccessWidget</name>
+    <message>
+        <source>%1 - Vyrja Remote Access</source>
+        <translation>%1 - Vyrja 远程访问</translation>
+    </message>
+    <message>
+        <source>%1 - %2 - Vyrja Remote Access</source>
+        <translation>%1 - %2 - Vyrja 远程访问</translation>
+    </message>
+</context>
+<context>
+    <name>ServiceConfigurationPage</name>
+    <message>
+        <source>Enable if a single Vyrja Server instance should be launched for the currently active session, no matter if local or remote.</source>
+        <translation>如果应为当前活动会话启动单个 Vyrja 服务器实例（无论本地还是远程），请启用此项。</translation>
+    </message>
+    <message>
+        <source>Vyrja server</source>
+        <translation>Vyrja 服务器</translation>
+    </message>
+    <message>
+        <source>Restart Vyrja Service</source>
+        <translation>重启 Vyrja 服务</translation>
+    </message>
+</context>
+<context>
+    <name>SetupWizard</name>
+    <message>
+        <source>Teacher computer</source>
+        <translation>教师计算机</translation>
+    </message>
+    <message>
+        <source>Student computer</source>
+        <translation>学生计算机</translation>
+    </message>
+    <message>
+        <source>Welcome! What will this computer be used for?</source>
+        <translation>欢迎！这台计算机将用于什么？</translation>
+    </message>
+    <message>
+        <source>Pick one – the wizard will do the rest. It only takes about a minute.</source>
+        <translation>选择一项 – 向导会完成其余工作。只需约一分钟。</translation>
+    </message>
+    <message>
+        <source>I want to monitor and control student computers (show my screen, lock screens, send messages, …).</source>
+        <translation>我想监控和控制学生计算机（显示我的屏幕、锁定屏幕、发送消息等）。</translation>
+    </message>
+    <message>
+        <source>This computer will be controlled by the teacher. Needs the key file from the teacher computer.</source>
+        <translation>这台计算机将由教师控制。需要教师计算机的密钥文件。</translation>
+    </message>
+    <message>
+        <source>Step 1 – Create the class security key</source>
+        <translation>第 1 步 – 创建课堂安全密钥</translation>
+    </message>
+    <message>
+        <source>The key makes sure only YOUR computer can control the students' computers.</source>
+        <translation>该密钥确保只有您的计算机才能控制学生的计算机。</translation>
+    </message>
+    <message>
+        <source>Give the key a short name (letters and numbers only), for example the class or lab name:</source>
+        <translation>给密钥起一个简短的名称（仅字母和数字），例如班级或实验室名称：</translation>
+    </message>
+    <message>
+        <source>If a key with this name already exists on this computer it will be reused.</source>
+        <translation>如果此计算机上已存在同名密钥，将重复使用它。</translation>
+    </message>
+    <message>
+        <source>Please use only letters, numbers, "-" and "_" in the key name.</source>
+        <translation>密钥名称请仅使用字母、数字、“-”和“_”。</translation>
+    </message>
+    <message>
+        <source>The key could not be created. Please run Vyrja Setup as administrator.&lt;br&gt;&lt;small&gt;%1&lt;/small&gt;</source>
+        <translation>无法创建密钥。请以管理员身份运行 Vyrja 设置。&lt;br&gt;&lt;small&gt;%1&lt;/small&gt;</translation>
+    </message>
+    <message>
+        <source>Step 2 – Save the key for the student computers</source>
+        <translation>第 2 步 – 保存学生计算机的密钥</translation>
+    </message>
+    <message>
+        <source>This small file is the "door key" for students' computers. It is safe to share – it only lets them recognize your computer.</source>
+        <translation>这个小文件是学生计算机的“门钥匙”。可以安全共享 – 它只让他们识别您的计算机。</translation>
+    </message>
+    <message>
+        <source>Where do you want to save it? Choose a USB drive or a shared folder:</source>
+        <translation>您想把它保存在哪里？选择 U 盘或共享文件夹：</translation>
+    </message>
+    <message>
+        <source>Browse…</source>
+        <translation>浏览…</translation>
+    </message>
+    <message>
+        <source>Choose folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <source>The key file could not be saved to this folder.&lt;br&gt;&lt;small&gt;%1&lt;/small&gt;</source>
+        <translation>无法将密钥文件保存到此文件夹。&lt;br&gt;&lt;small&gt;%1&lt;/small&gt;</translation>
+    </message>
+    <message>
+        <source>Computer Lab</source>
+        <translation>计算机实验室</translation>
+    </message>
+    <message>
+        <source>Search the network</source>
+        <translation>搜索网络</translation>
+    </message>
+    <message>
+        <source>Step 3 – Add the student computers</source>
+        <translation>第 3 步 – 添加学生计算机</translation>
+    </message>
+    <message>
+        <source>Vyrja can find students' computers by itself. They must be switched on and already set up as "Student computer".</source>
+        <translation>Vyrja 可以自行找到学生的计算机。它们必须已开机并已设置为“学生计算机”。</translation>
+    </message>
+    <message>
+        <source>Room / group name:</source>
+        <translation>教室/组名称：</translation>
+    </message>
+    <message>
+        <source>Search from</source>
+        <translation>搜索范围从</translation>
+    </message>
+    <message>
+        <source>to</source>
+        <translation>到</translation>
+    </message>
+    <message>
+        <source>Add by hand: IP address or computer name</source>
+        <translation>手动添加：IP 地址或计算机名称</translation>
+    </message>
+    <message>
+        <source>Add</source>
+        <translation>添加</translation>
+    </message>
+    <message>
+        <source>Select all</source>
+        <translation>全选</translation>
+    </message>
+    <message>
+        <source>Tip: you can also skip this step and add computers later in Vyrja Classroom.</source>
+        <translation>提示：您也可以跳过此步骤，稍后在 Vyrja Classroom 中添加计算机。</translation>
+    </message>
+    <message>
+        <source>Please wait until the search is finished.</source>
+        <translation>请等待搜索完成。</translation>
+    </message>
+    <message>
+        <source>Please enter valid IPv4 addresses, e.g. 192.168.1.1</source>
+        <translation>请输入有效的 IPv4 地址，例如 192.168.1.1</translation>
+    </message>
+    <message>
+        <source>Please search at most 1024 addresses at once (e.g. one /24 network).</source>
+        <translation>请一次最多搜索 1024 个地址（例如一个 /24 网络）。</translation>
+    </message>
+    <message>
+        <source>Searching…</source>
+        <translation>搜索中…</translation>
+    </message>
+    <message>
+        <source>Found %1 student computer(s). Untick any you don't want.</source>
+        <translation>找到 %1 台学生计算机。取消勾选您不想要的。</translation>
+    </message>
+    <message>
+        <source>No student computers found. Make sure they are switched on and set up, or add them by hand.</source>
+        <translation>未找到学生计算机。请确保它们已开机并已设置，或手动添加它们。</translation>
+    </message>
+    <message>
+        <source>Open Vyrja Classroom now</source>
+        <translation>立即打开 Vyrja Classroom</translation>
+    </message>
+    <message>
+        <source>All set!</source>
+        <translation>一切就绪！</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;b&gt;This computer is ready as the teacher computer.&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Class key: &lt;b&gt;%1&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Key file for students: &lt;b&gt;%2&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Student computers added: &lt;b&gt;%3&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Next: on every student computer, run &lt;i&gt;Vyrja Setup&lt;/i&gt;, choose &lt;b&gt;Student computer&lt;/b&gt; and pick the key file above.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;b&gt;此计算机已准备好作为教师计算机。&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;课堂密钥：&lt;b&gt;%1&lt;/b&gt;&lt;/li&gt;&lt;li&gt;学生密钥文件：&lt;b&gt;%2&lt;/b&gt;&lt;/li&gt;&lt;li&gt;已添加的学生计算机：&lt;b&gt;%3&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;接下来：在每台学生计算机上运行 &lt;i&gt;Vyrja 设置&lt;/i&gt;，选择&lt;b&gt;学生计算机&lt;/b&gt;并选取上面的密钥文件。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>Step 1 – Select the key file from the teacher</source>
+        <translation>第 1 步 – 选择教师的密钥文件</translation>
+    </message>
+    <message>
+        <source>It is the file ending in "_public_key.pem" that the teacher saved on a USB drive or shared folder.</source>
+        <translation>这是教师保存在 U 盘或共享文件夹中以“_public_key.pem”结尾的文件。</translation>
+    </message>
+    <message>
+        <source>Key files found on this computer:</source>
+        <translation>在此计算机上找到的密钥文件：</translation>
+    </message>
+    <message>
+        <source>…or choose the file yourself:</source>
+        <translation>…或自己选择文件：</translation>
+    </message>
+    <message>
+        <source>Select key file</source>
+        <translation>选择密钥文件</translation>
+    </message>
+    <message>
+        <source>Key files (*.pem)</source>
+        <translation>密钥文件 (*.pem)</translation>
+    </message>
+    <message>
+        <source>Please select a valid key file (named like &lt;i&gt;kelas_public_key.pem&lt;/i&gt;).</source>
+        <translation>请选择有效的密钥文件（名称如 &lt;i&gt;kelas_public_key.pem&lt;/i&gt;）。</translation>
+    </message>
+    <message>
+        <source>The key could not be imported. Please run Vyrja Setup as administrator.&lt;br&gt;&lt;small&gt;%1&lt;/small&gt;</source>
+        <translation>无法导入密钥。请以管理员身份运行 Vyrja 设置。&lt;br&gt;&lt;small&gt;%1&lt;/small&gt;</translation>
+    </message>
+    <message>
+        <source>Start automatically whenever this computer is switched on (recommended)</source>
+        <translation>每次此计算机开机时自动启动（推荐）</translation>
+    </message>
+    <message>
+        <source>Step 2 – Allow the teacher to connect</source>
+        <translation>第 2 步 – 允许教师连接</translation>
+    </message>
+    <message>
+        <source>This starts the background service that lets the teacher see and control this computer during class.</source>
+        <translation>这将启动后台服务，让教师在上课期间查看和控制此计算机。</translation>
+    </message>
+    <message>
+        <source>Windows may ask to allow the program through the firewall – please choose &lt;b&gt;Allow&lt;/b&gt;.</source>
+        <translation>Windows 可能会要求允许程序通过防火墙 – 请选择&lt;b&gt;允许&lt;/b&gt;。</translation>
+    </message>
+    <message>
+        <source>This computer is ready!</source>
+        <translation>此计算机已准备好！</translation>
+    </message>
+    <message>
+        <source>&lt;p&gt;&lt;b&gt;Student computer is set up.&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Computer name: &lt;b&gt;%1&lt;/b&gt;&lt;/li&gt;&lt;li&gt;IP address: &lt;b&gt;%2&lt;/b&gt;&lt;/li&gt;&lt;li&gt;Service status: &lt;b&gt;%3&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The teacher can now find this computer from the teacher's wizard (Step 3), or add it by hand using the name or IP address above.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;&lt;b&gt;学生计算机已设置完成。&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;计算机名称：&lt;b&gt;%1&lt;/b&gt;&lt;/li&gt;&lt;li&gt;IP 地址：&lt;b&gt;%2&lt;/b&gt;&lt;/li&gt;&lt;li&gt;服务状态：&lt;b&gt;%3&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;教师现在可以从教师向导（第 3 步）找到此计算机，或使用上面的名称或 IP 地址手动添加。&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <source>running ✔</source>
+        <translation>运行中 ✔</translation>
+    </message>
+    <message>
+        <source>starting… (check again in a few seconds)</source>
+        <translation>启动中…（几秒后再检查）</translation>
+    </message>
+    <message>
+        <source>Vyrja Quick Setup</source>
+        <translation>Vyrja 快速设置</translation>
+    </message>
+    <message>
+        <source>Next &gt;</source>
+        <translation>下一步 &gt;</translation>
+    </message>
+    <message>
+        <source>&lt; Back</source>
+        <translation>&lt; 返回</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <source>Finish</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <source>veyon-cli not found</source>
+        <translation>未找到 veyon-cli</translation>
+    </message>
+</context>
+<context>
+    <name>SlideshowPanel</name>
+    <message>
+        <source>Vyrja Classroom – Slideshow</source>
+        <translation>Vyrja Classroom – 幻灯片放映</translation>
     </message>
 </context>
 </TS>
